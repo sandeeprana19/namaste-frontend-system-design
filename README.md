@@ -44,3 +44,4 @@
 24. TLD: Top Level Domain.
 25. CRUD: Create Read Update Delete.
 26. br: Brotli.
+27. NGINX: engine x.
