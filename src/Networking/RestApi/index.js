@@ -33,7 +33,7 @@ app.get("/todos", (req, res) => {
 app.post("/todos", (req, res) => {
   const newTodo = req.body;
   todos.push(newTodo);
-  res.json({
+  res.status(201).json({
     message: "New Todo Added!",
   });
 });
@@ -49,11 +49,15 @@ app.put("/todos/:id", (req, res) => {
       id: todoParamId,
       ...newTodoData,
     };
-  }
 
-  res.json({
-    message: "Todo Updated Successfully",
-  });
+    res.json({
+      message: "Todo Updated Successfully",
+    });
+  } else {
+    res.status(400).json({
+      message: "Todo Id does not exist!",
+    });
+  }
 });
 
 // DELETE
