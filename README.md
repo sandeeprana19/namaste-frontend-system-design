@@ -45,3 +45,5 @@
 25. CRUD: Create Read Update Delete.
 26. br: Brotli.
 27. NGINX: engine x.
+28. GraphQL: Graph Query Language.
+29. SDL: GraphQL Schema Definition Language.
