@@ -47,3 +47,5 @@
 27. NGINX: engine x.
 28. GraphQL: Graph Query Language.
 29. SDL: GraphQL Schema Definition Language.
+30. RPC: Remote Procedure Call.
+31. gRPC: Google Remote Procedure Call.
