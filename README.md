@@ -18,6 +18,10 @@
 
 **A.** The following are the full form of all below abbreviations:
 
+## Networking:
+
+# How the Web Works:
+
 1. IoT: Internet of Things.
 2. DNS: Domain Name Server.
 3. LAN: Local Area Network.
@@ -30,11 +34,17 @@
 10. SSL: Secure Sockets Layer.
 11. TLS: Transport Layer Security.
 12. CSSOM: Cascading Style Sheets Object Model.
+
+# Communication Protocols:
+
 13. HTTP: Hyper Text Transfer Protocol.
 14. QUIC: Quick UDP(User Datagram Protocol) Internet Connection.
 15. SMTP: Simple Mail Transfer Protocol.
 16. FTP: File Transfer Protocol.
 17. API: Application Programming Interface.
+
+# REST APIs:
+
 18. REST: Representational State Transfer.
 19. GraphQL: Graph Query Language.
 20. gRPC: gRPC Remote Procedure Calls.
@@ -45,7 +55,14 @@
 25. CRUD: Create Read Update Delete.
 26. br: Brotli.
 27. NGINX: engine x.
+
+# GraphQL:
+
 28. GraphQL: Graph Query Language.
 29. SDL: GraphQL Schema Definition Language.
 30. RPC: Remote Procedure Call.
+
+# gRPC:
+
 31. gRPC: Google Remote Procedure Call.
+32. IDL: Interface Definition Language.
